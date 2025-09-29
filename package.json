@@ -1,0 +1,24 @@
+{
+  "name": "paradox-game-tracker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Odon2380/Paradox-Game-Tracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Odon2380/Paradox-Game-Tracker/issues"
+  },
+  "homepage": "https://github.com/Odon2380/Paradox-Game-Tracker#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
